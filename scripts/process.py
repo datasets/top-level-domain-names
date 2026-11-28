@@ -8,17 +8,31 @@ url = 'https://www.iana.org/domains/root/db'
 data = 'data/top-level-domain-names.csv'
 datapackage = './datapackage.json'
 header = ['Domain', 'Type', 'Sponsoring Organization']
+headers = {'User-Agent': 'datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)'}
 
 def update_dataset():
-    response = requests.get(url)
+    response = requests.get(url, headers=headers, timeout=120)
+    response.raise_for_status()
     soup = BeautifulSoup(response.text, 'html.parser')
-    table = soup.find("table", {"class": "iana-table"})
-    
+    # Columns: TLD | Status | Type | TLD Manager / Purpose | Script | Writing System | Sort
+    table = soup.find("table", id="ddtable")
+
     rows = [header]
-    for row in table.find_all('tr'):
-        row_data = [cell.text.strip() for cell in row.find_all('td') if cell.text.strip()]
-        if row_data:  # Only add non-empty rows
-            rows.append(row_data)
+    for row in table.find('tbody').find_all('tr'):
+        cells = row.find_all('td')
+        if len(cells) < 4:
+            continue
+        link = cells[0].find('a')
+        # The link also holds the script name and A-label in <span>s; keep only its own text
+        domain = ''.join(link.find_all(string=True, recursive=False)).strip()
+        if '\u200f' in domain:
+            # Right-to-left labels: keep the previous form (RLM, dot, label, LRM)
+            domain = '\u200f.' + domain.strip('\u200f\u200e').strip('.') + '\u200e'
+        tld_type = ' '.join(cells[2].get_text().split()).lower().replace(' ', '-')
+        manager = ' '.join(cells[3].get_text().split()) or 'Not assigned'
+        rows.append([domain, tld_type, manager])
+    if len(rows) < 1000:
+        raise SystemExit(f"Only {len(rows) - 1} TLDs parsed; page layout may have changed")
 
     with open(data, 'w', newline='') as file:
         writer = csv.writer(file)
