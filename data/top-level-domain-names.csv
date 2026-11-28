@@ -23,7 +23,7 @@ Domain,Type,Sponsoring Organization
 .adult,generic,ICM Registry AD LLC
 .ae,country-code,Telecommunications and Digital Government Regulatory Authority (TDRA)
 .aeg,generic,Aktiebolaget Electrolux
-.aero,sponsored,Societe Internationale de Telecommunications Aeronautique (SITA INC USA)
+.aero,generic,Societe Internationale de Telecommunications Aeronautique (SITA INC USA)
 .aetna,generic,Aetna Life Insurance Company
 .af,country-code,Ministry of Communications and IT
 .afamilycompany,generic,Not assigned
@@ -48,6 +48,7 @@ Domain,Type,Sponsoring Organization
 .ally,generic,Ally Financial Inc.
 .alsace,generic,REGION GRAND EST
 .alstom,generic,ALSTOM
+.alt,special-use,Used for alternative naming systems outside the global Domain Name System (DNS).
 .am,country-code,"""Internet Society"" Non-governmental Organization"
 .amazon,generic,"Amazon Registry Services, Inc."
 .americanexpress,generic,"American Express Travel Related Services Company, Inc."
@@ -73,12 +74,12 @@ Domain,Type,Sponsoring Organization
 .aramco,generic,Aramco Services Company
 .archi,generic,Identity Digital Limited
 .army,generic,"Dog Beach, LLC"
-.arpa,infrastructure,Internet Architecture Board (IAB)
+.arpa,special-use,Internet Architecture Board (IAB)
 .art,generic,UK Creative Ideas Limited
 .arte,generic,Association Relative à la Télévision Européenne G.E.I.E.
 .as,country-code,AS Domain Registry
 .asda,generic,Asda Stores Limited
-.asia,sponsored,DotAsia Organisation Ltd.
+.asia,generic,DotAsia Organisation Ltd.
 .associates,generic,"Binky Moon, LLC"
 .at,country-code,nic.at GmbH
 .athleta,generic,"The Gap, Inc."
@@ -143,7 +144,7 @@ Domain,Type,Sponsoring Organization
 .bing,generic,Microsoft Corporation
 .bingo,generic,"Binky Moon, LLC"
 .bio,generic,Identity Digital Limited
-.biz,generic-restricted,"Registry Services, LLC"
+.biz,generic,"Registry Services, LLC"
 .bj,country-code,Autorité de Régulation des Communications Electroniques et de la Poste du Bénin (ARCEP BENIN)
 .bl,country-code,Not assigned
 .black,generic,Identity Digital Limited
@@ -159,7 +160,7 @@ Domain,Type,Sponsoring Organization
 .bn,country-code,Authority for Info-communications Technology Industry of Brunei Darussalam (AITI)
 .bnl,generic,Not assigned
 .bnpparibas,generic,BNP Paribas
-.bo,country-code,Agencia para el Desarrollo de la Información de la Sociedad en Bolivia
+.bo,country-code,Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación
 .boats,generic,XYZ.COM LLC
 .boehringer,generic,Boehringer Ingelheim International GmbH
 .bofa,generic,Bank of America Corporation
@@ -224,7 +225,7 @@ Domain,Type,Sponsoring Organization
 .caseih,generic,Not assigned
 .cash,generic,"Binky Moon, LLC"
 .casino,generic,"Binky Moon, LLC"
-.cat,sponsored,Fundacio puntCAT
+.cat,generic,Fundacio puntCAT
 .catering,generic,"Binky Moon, LLC"
 .catholic,generic,Pontificium Consilium de Comunicationibus Socialibus (PCCS) (Pontifical Council for Social Communication)
 .cba,generic,COMMONWEALTH BANK OF AUSTRALIA
@@ -267,7 +268,7 @@ Domain,Type,Sponsoring Organization
 .cl,country-code,NIC Chile (University of Chile)
 .claims,generic,"Binky Moon, LLC"
 .cleaning,generic,"Binky Moon, LLC"
-.click,generic,Internet Naming Co.
+.click,generic,Waterford Limited
 .clinic,generic,"Binky Moon, LLC"
 .clinique,generic,The Estée Lauder Companies Inc.
 .clothing,generic,"Binky Moon, LLC"
@@ -281,7 +282,7 @@ Domain,Type,Sponsoring Organization
 .codes,generic,"Binky Moon, LLC"
 .coffee,generic,"Binky Moon, LLC"
 .college,generic,XYZ.COM LLC
-.cologne,generic,dotKoeln GmbH
+.cologne,generic,domainworx Service & Management GmbH
 .com,generic,VeriSign Global Registry Services
 .comcast,generic,Not assigned
 .commbank,generic,COMMONWEALTH BANK OF AUSTRALIA
@@ -298,7 +299,7 @@ Domain,Type,Sponsoring Organization
 .cooking,generic,"Registry Services, LLC"
 .cookingchannel,generic,Not assigned
 .cool,generic,"Binky Moon, LLC"
-.coop,sponsored,DotCooperation LLC
+.coop,generic,DotCooperation LLC
 .corsica,generic,Collectivité de Corse
 .country,generic,Internet Naming Co.
 .coupon,generic,"Amazon Registry Services, Inc."
@@ -389,14 +390,13 @@ Domain,Type,Sponsoring Organization
 .ec,country-code,ECUADORDOMAIN S.A.
 .eco,generic,Big Room Inc.
 .edeka,generic,EDEKA Verband kaufmännischer Genossenschaften e.V.
-.edu,sponsored,EDUCAUSE
+.edu,generic,EDUCAUSE
 .education,generic,"Binky Moon, LLC"
 .ee,country-code,Eesti Interneti Sihtasutus (EIS)
 .eg,country-code,"Egyptian Universities Network (EUN), Supreme Council of Universities"
 .eh,country-code,Not assigned
 .email,generic,"Binky Moon, LLC"
 .emerck,generic,Merck KGaA
-.emerson,generic,Not assigned
 .energy,generic,"Binky Moon, LLC"
 .engineer,generic,"Dog Beach, LLC"
 .engineering,generic,"Binky Moon, LLC"
@@ -418,6 +418,7 @@ Domain,Type,Sponsoring Organization
 .eus,generic,Puntueus Fundazioa
 .events,generic,"Binky Moon, LLC"
 .everbank,generic,Not assigned
+.example,special-use,Reserved for use in documentation and examples.
 .exchange,generic,"Binky Moon, LLC"
 .expert,generic,"Binky Moon, LLC"
 .exposed,generic,"Binky Moon, LLC"
@@ -453,8 +454,7 @@ Domain,Type,Sponsoring Organization
 .fishing,generic,"Registry Services, LLC"
 .fit,generic,"Registry Services, LLC"
 .fitness,generic,"Binky Moon, LLC"
-.fj,country-code,"The University of the South Pacific
-IT Services"
+.fj,country-code,The University of the South Pacific IT Services
 .fk,country-code,Falkland Islands Government
 .flickr,generic,"Flickr, Inc."
 .flights,generic,"Binky Moon, LLC"
@@ -541,7 +541,7 @@ IT Services"
 .google,generic,Charleston Road Registry Inc.
 .gop,generic,"Republican State Leadership Committee, Inc."
 .got,generic,"Jolly Host, LLC"
-.gov,sponsored,Cybersecurity and Infrastructure Security Agency
+.gov,generic,Cybersecurity and Infrastructure Security Agency
 .gp,country-code,Networking Technologies Group
 .gq,country-code,GETESA
 .gr,country-code,ICS-FORTH GR
@@ -573,7 +573,7 @@ IT Services"
 .health,generic,"Registry Services, LLC"
 .healthcare,generic,"Binky Moon, LLC"
 .help,generic,Innovation Service Ltd
-.helsinki,generic,City of Helsinki
+.helsinki,generic,Not assigned
 .here,generic,Charleston Road Registry Inc.
 .hermes,generic,Hermes International
 .hgtv,generic,Not assigned
@@ -617,7 +617,7 @@ IT Services"
 .ice,generic,"IntercontinentalExchange, Inc."
 .icu,generic,Shortdot SA
 .id,country-code,Perkumpulan Pengelola Nama Domain Internet Indonesia (PANDI)
-.ie,country-code,"University College Dublin, Computing Services, Computer Centre"
+.ie,country-code,IE Domain Registry CLG
 .ieee,generic,IEEE Global LLC
 .ifm,generic,ifm electronic gmbh
 .iinet,generic,Not assigned
@@ -638,10 +638,12 @@ IT Services"
 .institute,generic,"Binky Moon, LLC"
 .insurance,generic,fTLD Registry Services LLC
 .insure,generic,"Binky Moon, LLC"
-.int,sponsored,Internet Assigned Numbers Authority
+.int,generic,Internet Assigned Numbers Authority
 .intel,generic,Not assigned
+.internal,special-use,Used within private networks not intended for the global Internet
 .international,generic,"Binky Moon, LLC"
 .intuit,generic,"Intuit Administrative Services, Inc."
+.invalid,special-use,Used for clearly invalid domain names.
 .investments,generic,"Binky Moon, LLC"
 .io,country-code,Internet Computer Bureau Limited
 .ipiranga,generic,Ipiranga Produtos de Petroleo S.A.
@@ -673,7 +675,7 @@ IT Services"
 .jmp,generic,Matrix IP LLC
 .jnj,generic,"Johnson & Johnson Services, Inc."
 .jo,country-code,Ministry of Digital Economy and Entrepreneurship (MoDEE)
-.jobs,sponsored,Employ Media LLC
+.jobs,generic,Employ Media LLC
 .joburg,generic,ZA Central Registry NPC trading as ZA Central Registry
 .jot,generic,"Jolly Host, LLC"
 .joy,generic,"Amazon Registry Services, Inc."
@@ -681,7 +683,7 @@ IT Services"
 .jpmorgan,generic,"JPMorgan Chase Bank, National Association"
 .jprs,generic,"Japan Registry Services Co., Ltd."
 .juegos,generic,"Dog Beach, LLC"
-.juniper,generic,"JUNIPER NETWORKS, INC."
+.juniper,generic,Not assigned
 .kaufen,generic,"Dog Beach, LLC"
 .kddi,generic,KDDI CORPORATION
 .ke,country-code,Kenya Network Information Center (KeNIC)
@@ -701,7 +703,7 @@ IT Services"
 .kiwi,generic,DOT KIWI LIMITED
 .km,country-code,Comores Telecom
 .kn,country-code,"Ministry of Finance, Sustainable Development Information & Technology"
-.koeln,generic,dotKoeln GmbH
+.koeln,generic,domainworx Service & Management GmbH
 .komatsu,generic,Komatsu Ltd.
 .kosher,generic,Kosher Marketing Assets LLC
 .kp,country-code,Star Joint Venture Company
@@ -760,12 +762,13 @@ IT Services"
 .live,generic,"Dog Beach, LLC"
 .living,generic,Internet Naming Co.
 .lixil,generic,Not assigned
-.lk,country-code,"Council for Information Technology
-LK Domain Registrar"
+.lk,country-code,Council for Information Technology LK Domain Registrar
 .llc,generic,Identity Digital Limited
 .llp,generic,Intercap Registry Inc.
 .loan,generic,dot Loan Limited
 .loans,generic,"Binky Moon, LLC"
+.local,special-use,Used by Multicast DNS (mDNS) to allow devices to find each other on local networks
+.localhost,special-use,Refers to the same device
 .locker,generic,Orange Domains LLC
 .locus,generic,Locus Analytics LLC
 .loft,generic,Not assigned
@@ -829,7 +832,7 @@ LK Domain Registrar"
 .mh,country-code,Office of the Cabinet
 .miami,generic,"Registry Services, LLC"
 .microsoft,generic,Microsoft Corporation
-.mil,sponsored,DoD Network Information Center
+.mil,generic,DoD Network Information Center
 .mini,generic,Bayerische Motoren Werke Aktiengesellschaft
 .mint,generic,"Intuit Administrative Services, Inc."
 .mit,generic,Massachusetts Institute of Technology
@@ -872,27 +875,26 @@ LK Domain Registrar"
 .mtpc,generic,Not assigned
 .mtr,generic,MTR Corporation Limited
 .mu,country-code,Internet Direct Ltd
-.museum,sponsored,Museum Domain Management Association
+.museum,generic,Museum Domain Management Association
 .music,generic,DotMusic Limited
 .mutual,generic,Not assigned
 .mutuelle,generic,Not assigned
 .mv,country-code,Dhivehi Raajjeyge Gulhun PLC
 .mw,country-code,Malawi Sustainable Development Network Programme (Malawi SDNP)
-.mx,country-code,"NIC-Mexico
-ITESM - Campus Monterrey"
+.mx,country-code,NIC-Mexico ITESM - Campus Monterrey
 .my,country-code,MYNIC Berhad
 .mz,country-code,Centro de Informatica de Universidade Eduardo Mondlane
 .na,country-code,Namibian Network Information Center
 .nab,generic,National Australia Bank Limited
 .nadex,generic,Not assigned
 .nagoya,generic,"GMO Registry, Inc."
-.name,generic-restricted,"VeriSign Information Services, Inc."
+.name,generic,"VeriSign Information Services, Inc."
 .nationwide,generic,Not assigned
 .natura,generic,Not assigned
 .navy,generic,"Dog Beach, LLC"
 .nba,generic,"NBA REGISTRY, LLC"
 .nc,country-code,Office des Postes et Telecommunications
-.ne,country-code,SONITEL
+.ne,country-code,Niger Télécoms SA (NIGERTELECOMS)
 .nec,generic,NEC Corporation
 .net,generic,VeriSign Global Registry Services
 .netbank,generic,COMMONWEALTH BANK OF AUSTRALIA
@@ -946,6 +948,7 @@ ITESM - Campus Monterrey"
 .omega,generic,The Swatch Group Ltd
 .one,generic,One.com A/S
 .ong,generic,Public Interest Registry
+.onion,special-use,Used to access devices over the Tor network
 .onl,generic,"Jolly Host, LLC"
 .online,generic,Radix Technologies Inc. SEZC
 .onyourside,generic,Not assigned
@@ -1012,13 +1015,13 @@ ITESM - Campus Monterrey"
 .poker,generic,Identity Digital Limited
 .politie,generic,Politie Nederland
 .porn,generic,ICM Registry PN LLC
-.post,sponsored,Universal Postal Union
+.post,generic,Universal Postal Union
 .pr,country-code,Gauss Research Laboratory Inc.
 .pramerica,generic,Not assigned
 .praxi,generic,Praxi S.p.A.
 .press,generic,Radix Technologies Inc.
 .prime,generic,"Amazon Registry Services, Inc."
-.pro,generic-restricted,Identity Digital Limited
+.pro,generic,Identity Digital Limited
 .prod,generic,Charleston Road Registry Inc.
 .productions,generic,"Binky Moon, LLC"
 .prof,generic,Charleston Road Registry Inc.
@@ -1047,7 +1050,7 @@ ITESM - Campus Monterrey"
 .read,generic,"Amazon Registry Services, Inc."
 .realestate,generic,dotRealEstate LLC
 .realtor,generic,Real Estate Domains LLC
-.realty,generic,Internet Naming Co.
+.realty,generic,Waterford Limited
 .recipes,generic,"Binky Moon, LLC"
 .red,generic,Identity Digital Limited
 .redstone,generic,Not assigned
@@ -1088,13 +1091,13 @@ ITESM - Campus Monterrey"
 .rugby,generic,World Rugby Strategic Developments Limited
 .ruhr,generic,dotSaarland GmbH
 .run,generic,"Binky Moon, LLC"
-.rw,country-code,Rwanda Internet Community and Technology  Alliance (RICTA) Ltd
+.rw,country-code,Rwanda Internet Community and Technology Alliance (RICTA) Ltd
 .rwe,generic,RWE AG
 .ryukyu,generic,"BRregistry, Inc."
 .sa,country-code,"Communications, Space and Technology Commission"
 .saarland,generic,dotSaarland GmbH
 .safe,generic,"Amazon Registry Services, Inc."
-.safety,generic,"Safety Registry Services, LLC."
+.safety,generic,"Jolly Host, LLC"
 .sakura,generic,SAKURA internet Inc.
 .sale,generic,"Dog Beach, LLC"
 .salon,generic,"Binky Moon, LLC"
@@ -1229,8 +1232,7 @@ ITESM - Campus Monterrey"
 .sydney,generic,"State of New South Wales, Department of Premier and Cabinet"
 .symantec,generic,Not assigned
 .systems,generic,"Binky Moon, LLC"
-.sz,country-code,"University of Swaziland
-Department of Computer Science"
+.sz,country-code,University of Swaziland Department of Computer Science
 .tab,generic,Tabcorp Holdings Limited
 .taipei,generic,Taipei City Government
 .talk,generic,"Amazon Registry Services, Inc."
@@ -1248,11 +1250,12 @@ Department of Computer Science"
 .team,generic,"Binky Moon, LLC"
 .tech,generic,Radix Technologies Inc.
 .technology,generic,"Binky Moon, LLC"
-.tel,sponsored,Telnames Ltd.
+.tel,generic,Telnames Ltd.
 .telecity,generic,Not assigned
 .telefonica,generic,Not assigned
 .temasek,generic,Temasek Holdings (Private) Limited
 .tennis,generic,"Binky Moon, LLC"
+.test,special-use,For testing purposes
 .teva,generic,Teva Pharmaceutical Industries Limited
 .tf,country-code,Association Française pour le Nommage Internet en Coopération (A.F.N.I.C.)
 .tg,country-code,Autorité de Régulation des Communications Electroniques et des Postes (ARCEP)
@@ -1293,7 +1296,7 @@ Department of Computer Science"
 .trade,generic,Elite Registry Limited
 .trading,generic,"Dog Beach, LLC"
 .training,generic,"Binky Moon, LLC"
-.travel,sponsored,"Dog Beach, LLC"
+.travel,generic,"Dog Beach, LLC"
 .travelchannel,generic,Not assigned
 .travelers,generic,"Travelers TLD, LLC"
 .travelersinsurance,generic,"Travelers TLD, LLC"
@@ -1305,7 +1308,7 @@ Department of Computer Science"
 .tunes,generic,"Amazon Registry Services, Inc."
 .tushu,generic,"Amazon Registry Services, Inc."
 .tv,country-code,"Ministry of Transport, Energy, Communications and Innovations"
-.tvs,generic,T V SUNDRAM IYENGAR  & SONS PRIVATE LIMITED
+.tvs,generic,T V SUNDRAM IYENGAR & SONS PRIVATE LIMITED
 .tw,country-code,Taiwan Network Information Center (TWNIC)
 .tz,country-code,Tanzania Communications Regulatory Authority
 .ua,country-code,Hostmaster Ltd.
@@ -1371,6 +1374,7 @@ Department of Computer Science"
 .watches,generic,Identity Digital Limited
 .weather,generic,"The Weather Company, LLC"
 .weatherchannel,generic,"The Weather Company, LLC"
+.web,generic,"VeriSign, Inc."
 .webcam,generic,dot Webcam Limited
 .weber,generic,Saint-Gobain Weber SA
 .website,generic,Radix Technologies Inc.
@@ -1400,7 +1404,7 @@ Department of Computer Science"
 .xbox,generic,Microsoft Corporation
 .xerox,generic,Xerox DNHC LLC
 .xfinity,generic,Not assigned
-.xihuan,generic,"Beijing Qihu Keji Co., Ltd."
+.xihuan,generic,Not assigned
 .xin,generic,Elegant Leader Limited
 .测试,test,Not assigned
 .कॉम,generic,VeriSign Sarl
@@ -1421,12 +1425,11 @@ Department of Computer Science"
 .八卦,generic,Zodiac Gemini Ltd
 ‏.ישראל‎,country-code,The Israel Internet Association (RA)
 ‏.موقع‎,generic,Helium TLDs Ltd
-.一号店,generic,Not assigned
 .বাংলা,country-code,Posts and Telecommunications Division
 .公益,generic,China Organizational Name Administration Center
 .公司,generic,China Internet Network Information Center (CNNIC)
 .香格里拉,generic,Shangri-La International Hotel Management Limited
-.网站,generic,Global Website TLD Asia Limited
+.网站,generic,"Jolly Host, LLC"
 .移动,generic,Identity Digital Limited
 .我爱你,generic,Tycoon Treasure Limited
 .москва,generic,Foundation for Assistance for Internet Technologies and Infrastructure Development (FAITID)
@@ -1573,7 +1576,7 @@ Department of Computer Science"
 .テスト,test,Not assigned
 .政务,generic,China Organizational Name Administration Center
 .xperia,generic,Not assigned
-.xxx,sponsored,ICM Registry LLC
+.xxx,generic,ICM Registry LLC
 .xyz,generic,XYZ.COM LLC
 .yachts,generic,XYZ.COM LLC
 .yahoo,generic,Yahoo Inc.
@@ -1586,6 +1589,7 @@ Department of Computer Science"
 .you,generic,"Amazon Registry Services, Inc."
 .youtube,generic,Charleston Road Registry Inc.
 .yt,country-code,Association Française pour le Nommage Internet en Coopération (A.F.N.I.C.)
+.yu,country-code,Not assigned
 .yun,generic,"Beijing Qihu Keji Co., Ltd."
 .za,country-code,ZA Domain Name Authority
 .zappos,generic,"Amazon Registry Services, Inc."
@@ -1595,5 +1599,6 @@ Department of Computer Science"
 .zippo,generic,Not assigned
 .zm,country-code,Zambia Information and Communications Technology Authority (ZICTA)
 .zone,generic,"Binky Moon, LLC"
+.zr,country-code,Not assigned
 .zuerich,generic,Kanton Zürich (Canton of Zurich)
 .zw,country-code,Postal and Telecommunications Regulatory Authority of Zimbabwe (POTRAZ)
