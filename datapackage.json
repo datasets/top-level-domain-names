@@ -1,4 +1,5 @@
 {
+  "upkeep": {"mode": "living", "refresh": "quarterly", "workflow": ".github/workflows/actions.yml"},
   "title": "Top Level Domain Names",
   "name": "top-level-domain-names",
   "description": "This Data Package contains the delegation details of top-level domains",
