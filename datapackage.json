@@ -6,7 +6,7 @@
   },
   "title": "Top Level Domain Names",
   "name": "top-level-domain-names",
-  "description": "This Data Package contains the delegation details of top-level domains",
+  "description": "There are about 1,600 top-level domains, the last part of a web address, and more than 1,100 of them are generic names such as .shop or .app; one company, Binky Moon, runs almost 200. Every top-level domain with its type and the organisation that runs it, from the IANA root zone database.",
   "sources": [
     {
       "name": "The Internet Assigned Numbers Authority (IANA)",
@@ -55,5 +55,74 @@
   "collection": "reference-data",
   "has_solutions": [
     "global-country-region-reference-data"
+  ],
+  "views": [
+    {
+      "name": "top-sponsors",
+      "title": "One company, Binky Moon, runs almost 200 top-level domains",
+      "description": "Number of top-level domains run by each of the 10 organisations that run the most.",
+      "resources": [
+        "top-level-domain-names.csv"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "filter": {
+              "field": "Sponsoring Organization",
+              "oneOf": [
+                "Binky Moon, LLC",
+                "Amazon Registry Services, Inc.",
+                "Dog Beach, LLC",
+                "Charleston Road Registry Inc.",
+                "Registry Services, LLC",
+                "XYZ.COM LLC",
+                "Identity Digital Limited",
+                "VeriSign Sarl",
+                "Dish DBS Corporation",
+                "Microsoft Corporation"
+              ]
+            }
+          }
+        ],
+        "mark": {
+          "type": "bar",
+          "color": "#111827"
+        },
+        "encoding": {
+          "y": {
+            "field": "Sponsoring Organization",
+            "type": "nominal",
+            "sort": "-x",
+            "axis": {
+              "title": null
+            }
+          },
+          "x": {
+            "aggregate": "count",
+            "type": "quantitative",
+            "axis": {
+              "title": "Top-level domains run",
+              "grid": true,
+              "tickCount": 5
+            }
+          },
+          "tooltip": [
+            {
+              "field": "Sponsoring Organization",
+              "type": "nominal",
+              "title": "Organisation"
+            },
+            {
+              "aggregate": "count",
+              "type": "quantitative",
+              "title": "Top-level domains"
+            }
+          ]
+        }
+      }
+    }
   ]
 }

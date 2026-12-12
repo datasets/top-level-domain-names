@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/top-level-domain-names"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-This Data Package contains the delegation details of top-level domains
+There are about 1,600 top-level domains, the last part of a web address, and more than 1,100 of them are generic names such as .shop or .app; one company, Binky Moon, runs almost 200. Every top-level domain with its type and the organisation that runs it, from the IANA root zone database.
 
 ## Data
 
