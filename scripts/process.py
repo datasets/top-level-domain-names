@@ -7,7 +7,7 @@ from bs4 import BeautifulSoup
 url = 'https://www.iana.org/domains/root/db'
 data = 'data/top-level-domain-names.csv'
 datapackage = './datapackage.json'
-header = ['Domain', 'Type', 'Sponsoring Organization']
+header = ['Domain', 'Type', 'Sponsoring Organization', 'Status']
 headers = {'User-Agent': 'datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)'}
 
 def update_dataset():
@@ -30,7 +30,8 @@ def update_dataset():
             domain = '\u200f.' + domain.strip('\u200f\u200e').strip('.') + '\u200e'
         tld_type = ' '.join(cells[2].get_text().split()).lower().replace(' ', '-')
         manager = ' '.join(cells[3].get_text().split()) or 'Not assigned'
-        rows.append([domain, tld_type, manager])
+        status = ' '.join(cells[1].get_text().split()).lower()
+        rows.append([domain, tld_type, manager, status])
     if len(rows) < 1000:
         raise SystemExit(f"Only {len(rows) - 1} TLDs parsed; page layout may have changed")
 

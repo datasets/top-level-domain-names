@@ -6,11 +6,11 @@
   },
   "title": "Top Level Domain Names",
   "name": "top-level-domain-names",
-  "description": "There are about 1,600 top-level domains, the last part of a web address, and more than 1,100 of them are generic names such as .shop or .app; one company, Binky Moon, runs almost 200. Every top-level domain with its type and the organisation that runs it, from the IANA root zone database.",
+  "description": "More than 1,400 top-level domains, the last part of a web address, are in use, and more than 1,100 of them are generic names such as .shop or .app; one company, Binky Moon, runs almost 200. Every top-level domain with its type, the organisation that runs it and its status, from the IANA root zone database, including about 170 that are retired, reserved or not yet in use.",
   "sources": [
     {
       "name": "The Internet Assigned Numbers Authority (IANA)",
-      "path": "http://www.iana.org/domains/root/db",
+      "path": "https://www.iana.org/domains/root/db",
       "title": "The Internet Assigned Numbers Authority (IANA)"
     }
   ],
@@ -33,7 +33,7 @@
       "name": "top-level-domain-names.csv",
       "path": "data/top-level-domain-names.csv",
       "mediatype": "text/csv",
-      "bytes": 71582,
+      "bytes": 82992,
       "schema": {
         "fields": [
           {
@@ -47,6 +47,11 @@
           {
             "name": "Sponsoring Organization",
             "type": "string"
+          },
+          {
+            "name": "Status",
+            "type": "string",
+            "description": "IANA's status: active (in use), retired (withdrawn), reserved (kept for special use) or eligible (could be used but is not)"
           }
         ]
       }
