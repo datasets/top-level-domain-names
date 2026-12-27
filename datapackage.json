@@ -1,7 +1,7 @@
 {
   "upkeep": {
     "mode": "living",
-    "refresh": "quarterly",
+    "refresh": "monthly",
     "workflow": ".github/workflows/actions.yml"
   },
   "title": "Top Level Domain Names",
