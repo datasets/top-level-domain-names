@@ -64,8 +64,8 @@
   "views": [
     {
       "name": "top-sponsors",
-      "title": "One company, Binky Moon, runs almost 200 top-level domains",
-      "description": "Number of top-level domains run by each of the 10 organisations that run the most.",
+      "title": "Binky Moon, a company few have heard of, runs more web address endings than Google, Amazon and Verisign combined",
+      "description": "Number of top-level domains, such as .shop or .app, run by each of the 10 organisations that run the most. Google's are held by its company Charleston Road Registry.",
       "resources": [
         "top-level-domain-names.csv"
       ],
@@ -94,43 +94,111 @@
                 "Public Interest Registry"
               ]
             }
+          },
+          {
+            "calculate": "datum['Sponsoring Organization'] == 'Charleston Road Registry Inc.' ? 'Google' : datum['Sponsoring Organization'] == 'Amazon Registry Services, Inc.' ? 'Amazon' : datum['Sponsoring Organization'] == 'National Internet Exchange of India' ? 'India (NIXI)' : replace(replace(datum['Sponsoring Organization'], ', LLC', ''), ' LLC', '')",
+            "as": "Name"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "count",
+                "as": "n"
+              }
+            ],
+            "groupby": [
+              "Name",
+              "Sponsoring Organization"
+            ]
           }
         ],
-        "mark": {
-          "type": "bar",
-          "color": "#111827"
-        },
         "encoding": {
           "y": {
-            "field": "Sponsoring Organization",
+            "field": "Name",
             "type": "nominal",
-            "sort": "-x",
+            "sort": {
+              "field": "n",
+              "op": "max",
+              "order": "descending"
+            },
             "axis": {
               "title": null,
-              "labelLimit": 220
+              "labelFontSize": 13,
+              "labelLimit": 300
             }
           },
           "x": {
-            "aggregate": "count",
+            "field": "n",
             "type": "quantitative",
-            "axis": {
-              "title": "Top-level domains run",
-              "grid": true,
-              "tickCount": 5
+            "axis": null,
+            "scale": {
+              "domain": [
+                0,
+                240
+              ]
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": "datum.Name == 'Binky Moon'",
+                  "value": "#f97316"
+                },
+                "value": "#111827"
+              },
+              "tooltip": [
+                {
+                  "field": "Sponsoring Organization",
+                  "type": "nominal",
+                  "title": "Organisation"
+                },
+                {
+                  "field": "n",
+                  "type": "quantitative",
+                  "title": "Top-level domains"
+                }
+              ]
             }
           },
-          "tooltip": [
-            {
-              "field": "Sponsoring Organization",
-              "type": "nominal",
-              "title": "Organisation"
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6
             },
-            {
-              "aggregate": "count",
-              "type": "quantitative",
-              "title": "Top-level domains"
+            "encoding": {
+              "text": {
+                "field": "n",
+                "type": "quantitative"
+              }
             }
-          ]
+          }
+        ],
+        "config": {
+          "view": {
+            "stroke": null
+          },
+          "axis": {
+            "labelFontSize": 12,
+            "titleFontSize": 12,
+            "titleFontWeight": "normal",
+            "labelColor": "#4b5563",
+            "titleColor": "#4b5563",
+            "gridColor": "#e5e7eb",
+            "domain": false,
+            "ticks": false,
+            "labelPadding": 6
+          },
+          "text": {
+            "fontSize": 13,
+            "color": "#111827"
+          }
         }
       }
     }
