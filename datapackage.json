@@ -75,7 +75,7 @@
         "height": 320,
         "transform": [
           {
-            "calculate": "lower(datum['Sponsoring Organization']) == 'national internet exchange of india' ? 'National Internet Exchange of India' : lower(datum['Sponsoring Organization']) == 'amazon registry services, inc' ? 'Amazon Registry Services, Inc.' : datum['Sponsoring Organization'] == 'Public Interest Registry (PIR)' ? 'Public Interest Registry' : datum['Sponsoring Organization']",
+            "calculate": "lower(datum['Sponsoring Organization']) == 'national internet exchange of india' ? 'National Internet Exchange of India' : lower(datum['Sponsoring Organization']) == 'amazon registry services, inc' ? 'Amazon Registry Services, Inc.' : datum['Sponsoring Organization'] == 'Public Interest Registry (PIR)' ? 'Public Interest Registry' : indexof(lower(datum['Sponsoring Organization']), 'verisign') == 0 ? 'Verisign' : datum['Sponsoring Organization']",
             "as": "Sponsoring Organization"
           },
           {
@@ -90,7 +90,7 @@
                 "XYZ.COM LLC",
                 "Identity Digital Limited",
                 "National Internet Exchange of India",
-                "VeriSign Sarl",
+                "Verisign",
                 "Public Interest Registry"
               ]
             }
