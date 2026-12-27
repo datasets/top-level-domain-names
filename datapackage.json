@@ -75,6 +75,10 @@
         "height": 320,
         "transform": [
           {
+            "calculate": "lower(datum['Sponsoring Organization']) == 'national internet exchange of india' ? 'National Internet Exchange of India' : lower(datum['Sponsoring Organization']) == 'amazon registry services, inc' ? 'Amazon Registry Services, Inc.' : datum['Sponsoring Organization']",
+            "as": "Sponsoring Organization"
+          },
+          {
             "filter": {
               "field": "Sponsoring Organization",
               "oneOf": [
@@ -85,9 +89,9 @@
                 "Registry Services, LLC",
                 "XYZ.COM LLC",
                 "Identity Digital Limited",
+                "National Internet Exchange of India",
                 "VeriSign Sarl",
-                "Dish DBS Corporation",
-                "Microsoft Corporation"
+                "Dish DBS Corporation"
               ]
             }
           }
@@ -102,7 +106,8 @@
             "type": "nominal",
             "sort": "-x",
             "axis": {
-              "title": null
+              "title": null,
+              "labelLimit": 220
             }
           },
           "x": {
